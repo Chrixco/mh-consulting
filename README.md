@@ -177,6 +177,13 @@ Fernsehbeiträge und Presse, Texte unter `med.*` in `i18n.js`. Es wird nur
 Der BR-Beitrag vom 28.12.2026 ist bis 28.12.2028 in der ARD Mediathek
 verfügbar; danach Eintrag entfernen oder ersetzen.
 
+### Versionsangabe gegen veralteten Browser-Cache
+
+`style.css` und `i18n.js` werden in `index.html` mit `?v=JJJJMMTT` geladen.
+Bei Änderungen an einer der beiden Dateien den Wert erhöhen und
+`node tools/build-langs.js` ausführen — sonst trifft neues HTML auf alte
+Stile und Texte, und Besucher sehen Schlüssel wie „med.h2".
+
 ### Projekte-Sektion
 
 **Derzeit abgeschaltet**, bis echte Referenzen feststehen. Abschnitt und
