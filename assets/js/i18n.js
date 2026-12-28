@@ -145,6 +145,14 @@ de: {
   "abt.l1":"Muttersprache","abt.l2":"C1 — verhandlungssicher","abt.l3":"C1 — verhandlungssicher",
   "abt.cv":"Vollständiger Werdegang auf LinkedIn",
 
+  "med.h2":"In den Medien",
+  "med.1date":"28. Dezember 2026",
+  "med.1src":"BR · Abendschau – Der Süden",
+  "med.1t":"Irschenberg: Haushalte nach trockenen Jahren ohne Wasser",
+  "med.1d":"Viele Haushalte in Irschenberg versorgen sich selbst mit Wasser. Nach mehreren trockenen Jahren sind ihre Reserven erschöpft. Magdalena Huber ordnet die Lage als Wasserexpertin live in der Sendung ein.",
+  "med.1btn":"In der ARD Mediathek ansehen",
+  "med.1note":"Video, 8 Minuten. Verfügbar bis 28. Dezember 2028.",
+
   "cta.mini":"Erstgespräch",
   "cta.h2":"Ein Gespräch klärt mehr als drei E-Mails.",
   "cta.lede":"30 Minuten, kostenfrei und unverbindlich. Sie schildern Ihr Vorhaben, wir sagen offen, ob und wie wir helfen können — und in welcher Größenordnung sich das bewegt.",
@@ -353,6 +361,14 @@ en: {
   "abt.l1":"Native","abt.l2":"C1 — full professional","abt.l3":"C1 — full professional",
   "abt.cv":"Full career history on LinkedIn",
 
+  "med.h2":"In the media",
+  "med.1date":"28 December 2026",
+  "med.1src":"BR · Abendschau – Der Süden",
+  "med.1t":"Irschenberg: households without water after dry years",
+  "med.1d":"Many households in Irschenberg rely on their own water supply. After several dry years, their reserves have run out. Magdalena Huber joins the programme live as a water expert to explain the situation.",
+  "med.1btn":"Watch on ARD Mediathek",
+  "med.1note":"Video in German, 8 minutes. Available until 28 December 2028.",
+
   "cta.mini":"First call",
   "cta.h2":"One conversation settles more than three emails.",
   "cta.lede":"Thirty minutes, free and without obligation. You describe the project; we say plainly whether and how we can help — and roughly what it would cost.",
@@ -560,6 +576,14 @@ es: {
   "abt.t3t":"GIZ GmbH — Perú y Eschborn","abt.t3d":"Agua y saneamiento — tres años de asesoría técnica en Lima, antes el Secretariado SuSanA",
   "abt.l1":"Lengua materna","abt.l2":"C1 — competencia profesional","abt.l3":"C1 — competencia profesional",
   "abt.cv":"Trayectoria completa en LinkedIn",
+
+  "med.h2":"En los medios",
+  "med.1date":"28 de diciembre de 2026",
+  "med.1src":"BR · Abendschau – Der Süden",
+  "med.1t":"Irschenberg: hogares sin agua tras años de sequía",
+  "med.1d":"Muchos hogares de Irschenberg se abastecen con agua propia. Tras varios años secos, sus reservas se han agotado. Magdalena Huber analiza la situación en directo como experta en agua.",
+  "med.1btn":"Ver en ARD Mediathek",
+  "med.1note":"Vídeo en alemán, 8 minutos. Disponible hasta el 28 de diciembre de 2028.",
 
   "cta.mini":"Primera consulta",
   "cta.h2":"Una conversación aclara más que tres correos.",

@@ -170,6 +170,13 @@ Bedienung: Die ganze Karte ist klickbar, technisch aber ein echter
 Fokus springt auf die Karte zurück, und ein Sprachwechsel bei offenem
 Fenster übersetzt den Inhalt sofort mit.
 
+### Medien-Sektion
+
+Fernsehbeiträge und Presse, Texte unter `med.*` in `i18n.js`. Es wird nur
+**verlinkt**, nicht eingebettet — so lädt die Seite nichts von Dritten.
+Der BR-Beitrag vom 28.12.2026 ist bis 28.12.2028 in der ARD Mediathek
+verfügbar; danach Eintrag entfernen oder ersetzen.
+
 ### Projekte-Sektion
 
 **Derzeit abgeschaltet**, bis echte Referenzen feststehen. Abschnitt und
