@@ -168,7 +168,7 @@ de: {
   "ctc.lede":"Ein Erstgespräch von 30 Minuten ist kostenfrei. Danach wissen Sie, ob sich ein Auftrag lohnt — und wir auch.",
   "ctc.mail":"E-Mail","ctc.phone":"Telefon","ctc.addr":"Büro","ctc.profile":"Profil",
   "ph.mail":"huber@mh-consulting-wasser.de","ph.phone":"+49 160 96672854",
-  "ph.addr":"Illerstraße 24a<br>83022 Rosenheim<br>Deutschland",
+  "ph.addr":"Fellbachstraße 10a<br>83083 Riedering<br>Deutschland",
 
   "frm.name":"Name","frm.org":"Organisation","frm.mail":"E-Mail","frm.topic":"Thema",
   "frm.phone":"Telefon",
@@ -376,7 +376,7 @@ en: {
   "ctc.lede":"A first 30-minute conversation costs nothing. After it you'll know whether an assignment makes sense — and so will we.",
   "ctc.mail":"Email","ctc.phone":"Phone","ctc.addr":"Office","ctc.profile":"Profile",
   "ph.mail":"huber@mh-consulting-wasser.de","ph.phone":"+49 160 96672854",
-  "ph.addr":"Illerstraße 24a<br>83022 Rosenheim<br>Germany",
+  "ph.addr":"Fellbachstraße 10a<br>83083 Riedering<br>Germany",
 
   "frm.name":"Name","frm.org":"Organisation","frm.mail":"Email","frm.topic":"Topic",
   "frm.phone":"Phone",
@@ -584,7 +584,7 @@ es: {
   "ctc.lede":"Una primera conversación de 30 minutos no cuesta nada. Después sabrá si el encargo tiene sentido — y nosotros también.",
   "ctc.mail":"Correo","ctc.phone":"Teléfono","ctc.addr":"Oficina","ctc.profile":"Perfil",
   "ph.mail":"huber@mh-consulting-wasser.de","ph.phone":"+49 160 96672854",
-  "ph.addr":"Illerstraße 24a<br>83022 Rosenheim<br>Alemania",
+  "ph.addr":"Fellbachstraße 10a<br>83083 Riedering<br>Alemania",
 
   "frm.name":"Nombre","frm.org":"Organización","frm.mail":"Correo","frm.topic":"Tema",
   "frm.phone":"Teléfono",
