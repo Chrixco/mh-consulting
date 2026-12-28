@@ -172,6 +172,12 @@ Fenster übersetzt den Inhalt sofort mit.
 
 ### Projekte-Sektion
 
+**Derzeit abgeschaltet**, bis echte Referenzen feststehen. Abschnitt und
+Navigationspunkt sind in `index.html` auskommentiert, die Texte in `i18n.js`
+bleiben erhalten. Zum Einschalten nach `PROJEKTE-AUS` und `PROJEKTE-ENDE`
+suchen, an beiden Stellen die Kommentarzeichen samt Marken entfernen und
+`node tools/build-langs.js` ausführen.
+
 Die vier Einträge sind **leere Vorlagen**, keine echten Referenzen — die
 früheren Beschreibungen waren aus dem Lebenslauf abgeleitet und nicht belegt.
 Je Eintrag zu füllen (in `i18n.js`, alle drei Sprachen):
