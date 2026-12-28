@@ -507,6 +507,10 @@ h1{ color:var(--ink); margin:0 0 1.5rem; }
    bereits getroffen wurde. Die gemessenen Werte stehen im Block oben. */
 .venn--work .venn__labels text{ font-size:60px; fill:var(--white); }
 .venn--work .venn__core text{ font-size:100px; fill:var(--white); letter-spacing:-.02em; }
+/* "nosotros" ist bei 100px rund 410 Einheiten breit, das Mittelfeld nur 245.
+   Kleiner setzen und um die halbe Differenz der Versalhöhe anheben,
+   damit das Wort mittig im Feld sitzt. */
+html[lang="es"] .venn--work .venn__core text{ font-size:50px; transform:translateY(-18px); }
 
 .venn__chip{
   fill:var(--ink); fill-opacity:.55;
