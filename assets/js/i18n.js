@@ -152,6 +152,8 @@ de: {
   "med.1d":"Viele Haushalte in Irschenberg versorgen sich selbst mit Wasser. Nach mehreren trockenen Jahren sind ihre Reserven erschöpft. Magdalena Huber ordnet die Lage als Wasserexpertin live in der Sendung ein.",
   "med.1btn":"In der ARD Mediathek ansehen",
   "med.1note":"Video, 8 Minuten. Verfügbar bis 28. Dezember 2028.",
+  "med.1alt":"Szene aus der Sendung: Moderation im Studio, daneben die zugeschaltete Wasserexpertin auf der Videowand",
+  "med.1credit":"Bild: BR",
 
   "cta.mini":"Erstgespräch",
   "cta.h2":"Ein Gespräch klärt mehr als drei E-Mails.",
@@ -368,6 +370,8 @@ en: {
   "med.1d":"Many households in Irschenberg rely on their own water supply. After several dry years, their reserves have run out. Magdalena Huber joins the programme live as a water expert to explain the situation.",
   "med.1btn":"Watch on ARD Mediathek",
   "med.1note":"Video in German, 8 minutes. Available until 28 December 2028.",
+  "med.1alt":"Scene from the programme: the presenter in the studio, with the water expert joining on the video wall",
+  "med.1credit":"Image: BR",
 
   "cta.mini":"First call",
   "cta.h2":"One conversation settles more than three emails.",
@@ -584,6 +588,8 @@ es: {
   "med.1d":"Muchos hogares de Irschenberg se abastecen con agua propia. Tras varios años secos, sus reservas se han agotado. Magdalena Huber analiza la situación en directo como experta en agua.",
   "med.1btn":"Ver en ARD Mediathek",
   "med.1note":"Vídeo en alemán, 8 minutos. Disponible hasta el 28 de diciembre de 2028.",
+  "med.1alt":"Escena del programa: la presentación en el estudio y la experta en agua conectada en la pantalla",
+  "med.1credit":"Imagen: BR",
 
   "cta.mini":"Primera consulta",
   "cta.h2":"Una conversación aclara más que tres correos.",

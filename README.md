@@ -175,11 +175,13 @@ Fenster übersetzt den Inhalt sofort mit.
 Fernsehbeiträge und Presse, Texte unter `med.*` in `i18n.js`. Es wird nur
 **verlinkt**, nicht eingebettet — so lädt die Seite nichts von Dritten.
 Der BR-Beitrag vom 28.12.2026 ist bis 28.12.2028 in der ARD Mediathek
-verfügbar; danach Eintrag entfernen oder ersetzen.
+verfügbar; danach Eintrag entfernen oder ersetzen. Das Vorschaubild
+`assets/img/br-irschenberg.jpg` ist ein Standbild aus der Sendung, die
+Rechte liegen beim BR — Freigabe einholen und hier vermerken.
 
 ### Versionsangabe gegen veralteten Browser-Cache
 
-`style.css` und `i18n.js` werden in `index.html` mit `?v=JJJJMMTT` geladen.
+`style.css` und `i18n.js` werden in `index.html` mit `?v=JJJJMMTT` (bei Bedarf plus Buchstabe) geladen.
 Bei Änderungen an einer der beiden Dateien den Wert erhöhen und
 `node tools/build-langs.js` ausführen — sonst trifft neues HTML auf alte
 Stile und Texte, und Besucher sehen Schlüssel wie „med.h2".
